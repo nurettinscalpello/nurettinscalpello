@@ -4,12 +4,10 @@
 <blockquote>
 <p dir="auto"><strong>Main Languages</strong></p>
 <p align="left"> 
-  <img src="https://img.shields.io/badge/C%23-black?style=for-the-badge&amp;logo=c%23" alt="C#">
     <img src="https://img.shields.io/badge/typescript-black?style=for-the-badge&amp;logo=typescript" alt="typescript">
     <img src="https://img.shields.io/badge/tailwindcss-black?style=for-the-badge&amp;logo=tailwindcss" alt="tailwindcss">
   <img src="https://img.shields.io/badge/HTML5-black?style=for-the-badge&amp;logo=html5" alt="HTML5">
   <img src="https://img.shields.io/badge/CSS3-black?style=for-the-badge&amp;logo=css3&logoColor=blue" alt="CSS3">
-  <img src="https://img.shields.io/badge/javascript-black?style=for-the-badge&amp;logo=javascript" alt="javascript">
   <img src="https://img.shields.io/badge/react-black?style=for-the-badge&amp;logo=react" alt="react">
   <img src="https://img.shields.io/badge/Node.js-black?style=for-the-badge&amp;logo=node.js" alt="Node.js">
   <img src="https://img.shields.io/badge/next.js-black?style=for-the-badge&amp;logo=next.js" alt="next.js">
@@ -18,16 +16,8 @@
 <blockquote>
 <p dir="auto"><strong>Secondary Languages</strong></p>
 <p align="left"> 
-  <img src="https://img.shields.io/badge/C++-black?style=for-the-badge&amp;logo=c%2B%2B" alt="C++">
   <img src="https://img.shields.io/badge/Lua-black?style=for-the-badge&logo=lua" alt="Lua">
-  <img src="https://img.shields.io/badge/java-black?style=for-the-badge&amp;logo=java" alt="java">
-  <img src="https://img.shields.io/badge/SCSS-black?style=for-the-badge&amp;logo=scss&logoColor=pink" alt="scss">
-  <img src="https://img.shields.io/badge/Bootstrap-black?style=for-the-badge&amp;logo=bootstrap" alt="Bootstrap">
-  <img src="https://img.shields.io/badge/discord.js-black?style=for-the-badge&amp;logo=discord" alt="discord.js">
-  <img src="https://img.shields.io/badge/express.js-black?style=for-the-badge&amp;logo=express" alt="express.js">
   <img src="https://img.shields.io/badge/mysql-black?style=for-the-badge&amp;logo=mysql" alt="mysql">
-  <img src="https://img.shields.io/badge/vue.js-black?style=for-the-badge&amp;logo=vue.js" alt="vue">
-  <img src="https://img.shields.io/badge/ejs-black?style=for-the-badge&amp;logo=ejs&logoColor=yellow" alt="ejs">
   <img src="https://img.shields.io/badge/python-black?style=for-the-badge&amp;logo=python" alt="python">
   <img src="https://img.shields.io/badge/mongodb-black?style=for-the-badge&amp;logo=mongodb" alt="mongodb">
 </p>
@@ -36,8 +26,6 @@
 <p dir="auto"><strong>Programs that i work with</strong></p>
 <p align="left"> 
 <img src="https://img.shields.io/badge/Visual%20Studio%20Code-black?style=for-the-badge&logo=visual-studio-code&logoColor=blue" alt="Visual Studio Code">
-<img src="https://img.shields.io/badge/visual%20studio-black?style=for-the-badge&logo=visual-studio&logoColor=purple" alt="Visual Studio">
-<img src="https://img.shields.io/badge/IntelliJ%20IDEA-black?style=for-the-badge&logo=intellij-idea" alt="IntelliJ IDEA">
 <img src="https://img.shields.io/badge/Git-black?style=for-the-badge&logo=git" alt="Git">
 </p>
 </blockquote>
