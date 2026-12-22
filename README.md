@@ -1,35 +1,27 @@
-<h1 align="left">Eno - coding with ♥️</h1> 
-<img align="center" alt="Coding" width="800" src="https://i.imgur.com/25eHiKI.png">
+<a href="https://scalpello.de">
+  <picture>
+    <source media="(max-width: 600px)" srcset="images/hero-mobile.webp">
+    <img src="images/hero.webp" width="100%" alt="I'm Nurettin. I chisel brands. Founder of Scalpello. I design and build websites, brands and software, from the first idea to launch.">
+  </picture>
+</a>
 
-<blockquote>
-<p dir="auto"><strong>Main Languages</strong></p>
-<p align="left"> 
-    <img src="https://img.shields.io/badge/typescript-black?style=for-the-badge&amp;logo=typescript" alt="typescript">
-    <img src="https://img.shields.io/badge/tailwindcss-black?style=for-the-badge&amp;logo=tailwindcss" alt="tailwindcss">
-  <img src="https://img.shields.io/badge/HTML5-black?style=for-the-badge&amp;logo=html5" alt="HTML5">
-  <img src="https://img.shields.io/badge/CSS3-black?style=for-the-badge&amp;logo=css3&logoColor=blue" alt="CSS3">
-  <img src="https://img.shields.io/badge/react-black?style=for-the-badge&amp;logo=react" alt="react">
-  <img src="https://img.shields.io/badge/Node.js-black?style=for-the-badge&amp;logo=node.js" alt="Node.js">
-  <img src="https://img.shields.io/badge/next.js-black?style=for-the-badge&amp;logo=next.js" alt="next.js">
-</p>
-</blockquote>
-<blockquote>
-<p dir="auto"><strong>Secondary Languages</strong></p>
-<p align="left"> 
-  <img src="https://img.shields.io/badge/Lua-black?style=for-the-badge&logo=lua" alt="Lua">
-  <img src="https://img.shields.io/badge/mysql-black?style=for-the-badge&amp;logo=mysql" alt="mysql">
-  <img src="https://img.shields.io/badge/python-black?style=for-the-badge&amp;logo=python" alt="python">
-  <img src="https://img.shields.io/badge/mongodb-black?style=for-the-badge&amp;logo=mongodb" alt="mongodb">
-</p>
-</blockquote>
-<blockquote>
-<p dir="auto"><strong>Programs that i work with</strong></p>
-<p align="left"> 
-<img src="https://img.shields.io/badge/Visual%20Studio%20Code-black?style=for-the-badge&logo=visual-studio-code&logoColor=blue" alt="Visual Studio Code">
-<img src="https://img.shields.io/badge/Git-black?style=for-the-badge&logo=git" alt="Git">
-</p>
-</blockquote>
+<picture>
+  <source media="(max-width: 600px)" srcset="images/stack-mobile.webp">
+  <img src="images/stack.webp" width="100%" alt="What I build with. Languages: JavaScript, TypeScript, HTML, CSS, Sass, C#, Lua, Python, SQL, PowerShell, Batch. Frameworks: React, Next.js, Vue, Node.js, Tailwind CSS, Vite, shadcn/ui, Radix UI, .NET, WPF. Motion and 3D: Three.js, GSAP, Framer Motion, Lenis. Data and tools: MySQL, MongoDB, Supabase, Shopify, Vercel, Git, VS Code, Photoshop.">
+</picture>
 
-  
-  
-  
+<a href="https://github.com/DonEnoG/steelseries-sonar-mixer">
+  <picture>
+    <source media="(max-width: 600px)" srcset="images/mixer-mobile.webp">
+    <img src="images/mixer.webp" width="100%" alt="Mixer for SteelSeries Sonar, my free Windows app. Switch headphones, speakers and mic right next to the clock, without opening SteelSeries GG.">
+  </picture>
+</a>
+
+<a href="https://scalpello.de/#kontakt">
+  <picture>
+    <source media="(max-width: 600px)" srcset="images/contact-mobile.webp">
+    <img src="images/contact.webp" width="100%" alt="Let's build something that lasts. scalpello.de">
+  </picture>
+</a>
+
+[Website](https://scalpello.de) · [Instagram](https://www.instagram.com/scalpello.co/) · [LinkedIn](https://www.linkedin.com/company/146694406/)
