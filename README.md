@@ -15,7 +15,7 @@
 </p>
 
 <p>
-<a href="https://github.com/DonEnoG/steelseries-sonar-mixer">
+<a href="https://github.com/nurettinscalpello/steelseries-sonar-mixer">
   <picture>
     <source media="(max-width: 600px)" srcset="images/mixer-mobile.webp">
     <img src="images/mixer.webp" width="100%" alt="My latest free project: Mixer for SteelSeries Sonar. A Windows app to switch headphones, speakers and mic right next to the clock, without opening SteelSeries GG.">
